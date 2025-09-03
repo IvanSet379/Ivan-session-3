@@ -1,0 +1,7 @@
+#include <iostream>
+
+int main() {
+    printf ("halo nama saya Ivan Setiawan dan programming language favorit saya adalah c++.");
+
+    return 0;
+}
